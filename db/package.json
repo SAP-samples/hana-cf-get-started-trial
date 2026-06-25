@@ -5,7 +5,7 @@
     },
     "dependencies": {
         "hdb": "^2.27.1",
-        "@sap/hdi-deploy": "^5.6.1"
+        "@sap/hdi-deploy": "^5.7.0"
     },
     "scripts": {
         "start": "node node_modules/@sap/hdi-deploy/deploy.js --auto-undeploy --exit"

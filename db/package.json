@@ -4,7 +4,7 @@
         "node": ">=18"
     },
     "dependencies": {
-        "hdb": "^2.27.1",
+        "hdb": "^2.29.5",
         "@sap/hdi-deploy": "^5.6.1"
     },
     "scripts": {
